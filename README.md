@@ -111,6 +111,7 @@
 ---
 
 ## 🏆 Tech Leadership & Awards
+
 * 🥇 **1st Place, Best Prototype Award:** Technology Entrepreneurship product showcase (Team Leader).
 * 🥈 **Silver Award Winner:** Virtual Innovation Competition (VIC) for the 'iRainTank' project (Team Leader).
 * 🥇 **1st Place, STEM Project:** Karnival STEM — Developed a fully functional hydraulic robotic arm.
