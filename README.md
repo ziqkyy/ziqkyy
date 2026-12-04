@@ -18,6 +18,8 @@
   </a>
 </div>
 
+---
+
 ### 👨‍💻 About Me
 
 * 🎓 **Education:** Final-year Bachelor of Computer Science (Hons.) student at UiTM (Expected Dec 2026).
