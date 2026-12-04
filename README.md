@@ -1,6 +1,6 @@
 <div align="center">
   
-  <h1>Muhamad Haziq Iqmal! 👋</h1>
+  <h1>Muhamad Haziq Iqmal 👋</h1>
   <h3>Data Analytics | Data Science | Data Engineering | Software Engineer | AI Automation</h3>
   
   <p>
