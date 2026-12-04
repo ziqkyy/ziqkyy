@@ -10,7 +10,7 @@ I am a final-year Computer Science student at UiTM with a strong focus on fullst
 
 - 🏆 Achievements: Silver Award (Virtual Innovation Competition) for the 'iRainTank' project and 1st Place for Best Prototype in Technology Entrepreneurship.
 
-- 📫 How to reach me: xmrhaziqiqmal@gmail.com | [Click here for my LinkedIn](https://linkedin.com/in/hxziqiqmal)
+- 📫 Contact Me: xmrhaziqiqmal@gmail.com | [LinkedIn](https://linkedin.com/in/hxziqiqmal)
 
 🛠️ Tech Stack & Tools
 
