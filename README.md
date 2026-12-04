@@ -108,6 +108,8 @@
 ### 🏡 Malaysian Property Price Classification
 > Prepared and analyzed real estate datasets to classify prices by property type, building and evaluating a **Decision Tree model** in **WEKA** to identify main pricing factors.
 
+---
+
 ## 🏆 Tech Leadership & Awards
 * 🥇 **1st Place, Best Prototype Award:** Technology Entrepreneurship product showcase (Team Leader).
 * 🥈 **Silver Award Winner:** Virtual Innovation Competition (VIC) for the 'iRainTank' project (Team Leader).
