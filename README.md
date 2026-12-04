@@ -115,6 +115,8 @@
 * 🤝 **Vice President:** Service-Learning Malaysia (SULAM) — Led the "Bengkel Jom Mengaji" organizing committee.
 * 🏅 **Executive Committee:** Jawatankuasa Sukan Pelajar (JSP) — Managed internal welfare for the Student Sports Committee.
 
+---
+
 <div align="center">
   <h3><i>Always eager to learn new technologies and build impactful solutions.</i></h3>
 </div>
