@@ -1,7 +1,7 @@
 <div align="center">
   
   <h1>Muhamad Haziq Iqmal! 👋</h1>
-  <h3>Data Analytics | Data Science | Data Engineering & AI Automation</h3>
+  <h3>Data Analytics | Data Science | Data Engineering | Software Engineer | AI Automation</h3>
   
   <p>
     <i>Final-year Computer Science student at UiTM building fullstack web apps, engineering databases, <br>
