@@ -21,10 +21,10 @@
 ---
 
 ## 👨‍💻 About Me
-* 🎓 **Education:** Final-year **Bachelor of Computer Science (Hons.)** student at **UiTM** (Expected **Dec 2026**).
-* 💼 **Current Role:** **Data Science and Automation Engineering Intern** at **Able Perfect Sdn Bhd**.
-* ⚙️ **What I Do:** Build **fullstack systems** (mobile/desktop), **engineer databases**, integrate with enterprise systems like **SAP**, and design **real-time data dashboards**.
-* 🏆 **Achievements:** **Silver Award** (Virtual Innovation Competition) for the 'iRainTank' project and **1st Place for Best Prototype** in Technology Entrepreneurship.
+* 🎓 **Education:** Final-year **Bachelor of Computer Science (Hons.)** at UiTM (Expected Dec 2026) | **Diploma in Statistics** at UiTM Tapah.
+* 💼 **Current Role:** **Data Science and Automation Engineering Intern** at Able Perfect Sdn Bhd.
+* ⚙️ **What I Do:** Build fullstack systems, engineer databases, integrate with SAP, and design real-time Power BI dashboards.
+* 🎯 **Core Competencies:** Fullstack Development, System Development Life Cycle (SDLC), Requirements Gathering, Stakeholder Management, and Data Engineering.
 
 ---
 
@@ -68,8 +68,18 @@
 ### 🎟️ Fullstack Cinema Booking System
 > Developed a comprehensive **web-based movie reservation system** using **Java Server Pages (JSP)**, **Servlets**, HTML, and CSS.
 
-### 📊 Data Analytics & Machine Learning
-> Modeled **EV adoption trends** using **Power BI** and classified Malaysian property prices by building a **Decision Tree model** in **WEKA**.
+### 📈 EV Adoption Data Analysis
+> Cleaned and modeled electric vehicle population data using **Power BI** to design interactive dashboards that clearly present adoption patterns and growth trends.
+
+### 🏡 Malaysian Property Price Classification
+> Prepared and analyzed real estate datasets to classify prices by property type, building and evaluating a **Decision Tree model** in **WEKA** to identify main pricing factors.
+
+---
+
+## 🏆 Tech Leadership & Awards
+* 🥇 **1st Place, Best Prototype Award:** Technology Entrepreneurship product showcase.
+* 🥈 **Silver Award Winner:** Virtual Innovation Competition (VIC) for the 'iRainTank' project.
+* 🥇 **1st Place, STEM Project (Karnival STEM):** Developed a fully functional hydraulic robotic arm to simulate industrial mechanical movements.
 
 ---
 
