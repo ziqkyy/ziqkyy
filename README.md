@@ -28,14 +28,6 @@
 
 ---
 
-## 💼 Work Experience
-* 👨‍💻 **Data Science and Automation Engineering Intern** | *Able Perfect Sdn Bhd* (Sep 2026 – Dec 2026)
-  * Researched, planned, and built a fullstack system to digitize manual reporting for the production floor. Handled system testing, deployment, SAP integration, and real-time Power BI reporting.
-* ☕ **Barista & Baker (Part-Time & Full-Time)** | *ZUS Coffee, Tiger Sugar, Famous Amos, AZ Coffee, Mukarami* (2021 – 2025)
-  * Balanced fast-paced F&B operations, building strong time management, reliability, and customer service skills.
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Languages
@@ -46,8 +38,24 @@
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /> &nbsp;
   <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> &nbsp;
   <img src="https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white" alt="R" /> &nbsp;
-  <img src="https://img.shields.io/badge/sql-%234479A1.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" /> &nbsp;
-  <img src="https://img.shields.io/badge/arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/sql-%234479A1.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
+</p>
+
+### 🤖 AI & Machine Learning
+<p align="left">
+  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> &nbsp;
+  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> &nbsp;
+  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" /> &nbsp;
+  <img src="https://img.shields.io/badge/Machine%20Learning-%23FF9900.svg?style=for-the-badge" alt="Machine Learning" /> &nbsp;
+  <img src="https://img.shields.io/badge/Computer%20Vision-%235C6BC0.svg?style=for-the-badge" alt="Computer Vision" />
+</p>
+
+### 📟 IoT & Embedded Systems
+<p align="left">
+  <img src="https://img.shields.io/badge/arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" /> &nbsp;
+  <img src="https://img.shields.io/badge/ESP32-%23E7352C.svg?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" /> &nbsp;
+  <img src="https://img.shields.io/badge/IoT-%23007BFF.svg?style=for-the-badge" alt="IoT" /> &nbsp;
+  <img src="https://img.shields.io/badge/Embedded%20Systems-%231E88E5.svg?style=for-the-badge" alt="Embedded Systems" />
 </p>
 
 ### 🌐 Web Development
@@ -76,12 +84,15 @@
   <img src="https://img.shields.io/badge/WEKA-%23000000.svg?style=for-the-badge" alt="WEKA" />
 </p>
 
-### 🔧 Tools & IDEs
+### 🔧 Tools, Design & Infrastructure
 <p align="left">
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> &nbsp;
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> &nbsp;
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> &nbsp;
   <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" /> &nbsp;
-  <img src="https://img.shields.io/badge/NetBeans-%231B6AC6.svg?style=for-the-badge&logo=apache-netbeans&logoColor=white" alt="NetBeans" />
+  <img src="https://img.shields.io/badge/NetBeans-%231B6AC6.svg?style=for-the-badge&logo=apache-netbeans&logoColor=white" alt="NetBeans" /> &nbsp;
+  <img src="https://img.shields.io/badge/XAMPP-%23F37623.svg?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" /> &nbsp;
+  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
 </p>
 
 ---
