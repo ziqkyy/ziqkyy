@@ -18,19 +18,15 @@
 
 </div>
 
----
-
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 * 💼 **Current Role:** **Data Science and Automation Engineering Intern** at Able Perfect Sdn Bhd.
 * ⚙️ **What I Do:** Build fullstack systems, engineer databases, integrate with SAP, and design real-time Power BI dashboards.
 * 🗣️ **Languages:** English (Fluent), Bahasa Melayu (Native), Mandarin (Beginner).
 * 🎯 **Core Competencies:** Fullstack Development, SDLC, Relational Database Design, Requirements Gathering, Stakeholder Management, Analytical Thinking, and Problem Solving.
 
----
+## 🛠️ Tech Stack & Tools
 
-### 🛠️ Tech Stack & Tools
-
-#### 💻 Languages
+### 💻 Languages
 <p align="left">
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> &nbsp;
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> &nbsp;
@@ -41,7 +37,7 @@
   <img src="https://img.shields.io/badge/sql-%234479A1.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
 </p>
 
-#### 🤖 AI & Machine Learning
+### 🤖 AI & Machine Learning
 <p align="left">
   <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> &nbsp;
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> &nbsp;
@@ -50,7 +46,7 @@
   <img src="https://img.shields.io/badge/Computer%20Vision-%235C6BC0.svg?style=for-the-badge" alt="Computer Vision" />
 </p>
 
-#### 📟 IoT & Embedded Systems
+### 📟 IoT & Embedded Systems
 <p align="left">
   <img src="https://img.shields.io/badge/arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" /> &nbsp;
   <img src="https://img.shields.io/badge/ESP32-%23E7352C.svg?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" /> &nbsp;
@@ -58,7 +54,7 @@
   <img src="https://img.shields.io/badge/Embedded%20Systems-%231E88E5.svg?style=for-the-badge" alt="Embedded Systems" />
 </p>
 
-#### 🌐 Web Development
+### 🌐 Web Development
 <p align="left">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> &nbsp;
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> &nbsp;
@@ -67,7 +63,7 @@
   <img src="https://img.shields.io/badge/JDBC-%23007396.svg?style=for-the-badge&logo=java&logoColor=white" alt="JDBC" />
 </p>
 
-#### 🗄️ Databases
+### 🗄️ Databases
 <p align="left">
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres" /> &nbsp;
   <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> &nbsp;
@@ -75,7 +71,7 @@
   <img src="https://img.shields.io/badge/pgAdmin-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgAdmin" />
 </p>
 
-#### 📊 Data Engineering & Analytics
+### 📊 Data Engineering & Analytics
 <p align="left">
   <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power Bi" /> &nbsp;
   <img src="https://img.shields.io/badge/SAP-%230FAAFF.svg?style=for-the-badge&logo=sap&logoColor=white" alt="SAP" /> &nbsp;
@@ -84,7 +80,7 @@
   <img src="https://img.shields.io/badge/WEKA-%23000000.svg?style=for-the-badge" alt="WEKA" />
 </p>
 
-#### 🔧 Tools, Design & Infrastructure
+### 🔧 Tools, Design & Infrastructure
 <p align="left">
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> &nbsp;
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> &nbsp;
@@ -95,35 +91,29 @@
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
 </p>
 
----
+## 🚀 Featured Projects
 
-### 🚀 Featured Projects
-
-**🏭 Daily Reports Digitalization (Enterprise System)**
+### 🏭 Daily Reports Digitalization (Enterprise System)
 > Built a **Python/SQL-based** web and mobile application to digitize manual production workflows. Engineered a **PostgreSQL database**, integrated data directly into **SAP**, and automated **6 real-time Power BI** monitoring dashboards.
 
-**🚗 Vision-Based CNN Self-Driving Car Prototype**
+### 🚗 Vision-Based CNN Self-Driving Car Prototype
 > Trained a **Convolutional Neural Network (CNN)** for **real-time lane detection** and obstacle classification, integrating the model with an **Arduino-controlled** hardware prototype.
 
-**🎟️ Fullstack Cinema Booking System**
+### 🎟️ Fullstack Cinema Booking System
 > Developed a comprehensive **web-based movie reservation system** using **Java Server Pages (JSP)**, **Servlets**, HTML, and CSS.
 
-**📈 EV Adoption Data Analysis**
+### 📈 EV Adoption Data Analysis
 > Cleaned and modeled electric vehicle population data using **Power BI** to design interactive dashboards that clearly present adoption patterns and growth trends.
 
-**🏡 Malaysian Property Price Classification**
+### 🏡 Malaysian Property Price Classification
 > Prepared and analyzed real estate datasets to classify prices by property type, building and evaluating a **Decision Tree model** in **WEKA** to identify main pricing factors.
 
----
-
-### 🏆 Tech Leadership & Awards
+## 🏆 Tech Leadership & Awards
 * 🥇 **1st Place, Best Prototype Award:** Technology Entrepreneurship product showcase (Team Leader).
 * 🥈 **Silver Award Winner:** Virtual Innovation Competition (VIC) for the 'iRainTank' project (Team Leader).
 * 🥇 **1st Place, STEM Project:** Karnival STEM — Developed a fully functional hydraulic robotic arm.
 * 🤝 **Vice President:** Service-Learning Malaysia (SULAM) — Led the "Bengkel Jom Mengaji" organizing committee.
 * 🏅 **Executive Committee:** Jawatankuasa Sukan Pelajar (JSP) — Managed internal welfare for the Student Sports Committee.
-
----
 
 <div align="center">
   <h3><i>Always eager to learn new technologies and build impactful solutions.</i></h3>
