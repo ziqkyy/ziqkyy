@@ -18,15 +18,11 @@
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 * 💼 **Current Role:** **Data Science and Automation Engineering Intern** at Able Perfect Sdn Bhd.
 * ⚙️ **What I Do:** Build fullstack systems, engineer databases, integrate with SAP, and design real-time Power BI dashboards.
 * 🗣️ **Languages:** English (Fluent), Bahasa Melayu (Native), Mandarin (Beginner).
 * 🎯 **Core Competencies:** Fullstack Development, SDLC, Relational Database Design, Requirements Gathering, Stakeholder Management, Analytical Thinking, and Problem Solving.
-
----
 
 ## 🛠️ Tech Stack & Tools
 
@@ -95,8 +91,6 @@
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
 </p>
 
----
-
 ## 🚀 Featured Projects
 
 ### 🏭 Daily Reports Digitalization (Enterprise System)
@@ -114,16 +108,12 @@
 ### 🏡 Malaysian Property Price Classification
 > Prepared and analyzed real estate datasets to classify prices by property type, building and evaluating a **Decision Tree model** in **WEKA** to identify main pricing factors.
 
----
-
 ## 🏆 Tech Leadership & Awards
 * 🥇 **1st Place, Best Prototype Award:** Technology Entrepreneurship product showcase (Team Leader).
 * 🥈 **Silver Award Winner:** Virtual Innovation Competition (VIC) for the 'iRainTank' project (Team Leader).
 * 🥇 **1st Place, STEM Project:** Karnival STEM — Developed a fully functional hydraulic robotic arm.
 * 🤝 **Vice President:** Service-Learning Malaysia (SULAM) — Led the "Bengkel Jom Mengaji" organizing committee.
 * 🏅 **Executive Committee:** Jawatankuasa Sukan Pelajar (JSP) — Managed internal welfare for the Student Sports Committee.
-
----
 
 <div align="center">
   <h3><i>Always eager to learn new technologies and build impactful solutions.</i></h3>
