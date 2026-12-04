@@ -8,11 +8,14 @@
     and automating enterprise systems to drive data-driven decisions.</i>
   </p>
 
-  <p>
-    <a href="mailto:xmrhaziqiqmal@gmail.com">✉️ Email Me</a> •
-    <a href="https://linkedin.com/in/hxziqiqmal">🔗 LinkedIn</a>
-  </p>
-
+<div align="center">
+  <a href="mailto:xmrhaziqiqmal@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/hxziqiqmal">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </div>
 
 ---
