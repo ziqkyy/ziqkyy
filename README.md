@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 * 💼 **Current Role:** **Data Science and Automation Engineering Intern** at Able Perfect Sdn Bhd.
-* ⚙️ **What I Do:** Build fullstack systems, engineer databases, integrate with SAP, and design real-time Power BI dashboards.
+* ⚙️ **What I Do:** Build fullstack systems, engineer databases, and design real-time Power BI dashboards.
 * 🗣️ **Languages:** English (Fluent), Bahasa Melayu (Native), Mandarin (Beginner).
 * 🎯 **Core Competencies:** Fullstack Development, SDLC, Relational Database Design, Requirements Gathering, Stakeholder Management, Analytical Thinking, and Problem Solving.
 
