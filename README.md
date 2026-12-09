@@ -106,10 +106,10 @@
 ### 📜 [iPantuning - Malay Pantun Theme Classification](https://github.com/ziqkyy/iPanTuning-System)
 > Built a **Flask** web system that classifies traditional Malay pantun into six themes, comparing a **1D-CNN** (TensorFlow / Keras) with a **Naive Bayes** (TF-IDF) model, with a searchable pantun library and classification history in **MySQL**.
 
-### 📈 EV Adoption Data Analysis
+### 📈 [EV Adoption Data Analysis](https://github.com/ziqkyy/Electric-Vehicle-Analytics-Dashboard)
 > Cleaned and modeled electric vehicle population data using **Power BI** to design interactive dashboards that clearly present adoption patterns and growth trends.
 
-### 🏡 Malaysian Property Price Classification
+### 🏡 [Malaysian Property Price Classification](https://github.com/ziqkyy/Malaysian-Property-Price-Classification)
 > Prepared and analyzed real estate datasets to classify prices by property type, building and evaluating a **Decision Tree model** in **WEKA** to identify main pricing factors.
 
 ---
