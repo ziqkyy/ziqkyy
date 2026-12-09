@@ -97,11 +97,14 @@
 ### 🏭 Daily Reports Digitalization (Enterprise System)
 > Built a **Python/SQL-based** web and mobile application to digitize manual production workflows. Engineered a **PostgreSQL database**, integrated data directly into **SAP**, and automated **6 real-time Power BI** monitoring dashboards.
 
-### 🚗 Vision-Based CNN Self-Driving Car Prototype
-> Trained a **Convolutional Neural Network (CNN)** for **real-time lane detection** and obstacle classification, integrating the model with an **Arduino-controlled** hardware prototype.
+### 🚗 [Vision-Based CNN Self-Driving Car Prototype](https://github.com/ziqkyy/Vision-Based-CNN-Self-Driving-Car-Prototype)
+> Trained a **9-class Convolutional Neural Network (CNN)** for **real-time obstacle classification** from an **ESP32-CAM** stream, combined with **IR lane keeping** and **ultrasonic braking** on an **Arduino-controlled** prototype, monitored through a **Flask** dashboard.
 
-### 🎟️ Fullstack Cinema Booking System
-> Developed a comprehensive **web-based movie reservation system** using **Java Server Pages (JSP)**, **Servlets**, HTML, and CSS.
+### 🎟️ [Fullstack Cinema Booking System](https://github.com/ziqkyy/Sinema-Movies-System)
+> Developed a comprehensive **web-based movie reservation system** using **Java 21**, **Jakarta EE (JSP, Servlets, JDBC)** and **MariaDB**, with seat selection, showtime scheduling and separate customer and admin portals.
+
+### 📜 [iPantuning - Malay Pantun Theme Classification](https://github.com/ziqkyy/iPanTuning-System)
+> Built a **Flask** web system that classifies traditional Malay pantun into six themes, comparing a **1D-CNN** (TensorFlow / Keras) with a **Naive Bayes** (TF-IDF) model, with a searchable pantun library and classification history in **MySQL**.
 
 ### 📈 EV Adoption Data Analysis
 > Cleaned and modeled electric vehicle population data using **Power BI** to design interactive dashboards that clearly present adoption patterns and growth trends.
