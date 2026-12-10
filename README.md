@@ -95,7 +95,7 @@
 ## 🚀 Featured Projects
 
 ### 🏭 Daily Reports Digitalization (Enterprise System)
-> Built a **Python/SQL-based** web and mobile application to digitize manual production workflows. Engineered a **PostgreSQL database**, integrated data directly into **SAP**, and automated **6 real-time Power BI** monitoring dashboards.
+> Built and deployed a **Django (Python) + PostgreSQL** production system for **two palm-oil refinery factories**, replacing **35 manual paper forms** and **40 manual Excel reports**. It covers tank-farm stock, plant production, utilities and gas consumption, warehouse inventory and QA certificates, with **role-based approval workflows** (key in → submit → confirm & lock), **automated variance and loss alerts**, a **tamper-evident audit trail**, **phone-friendly** pages for shift supervisors, a daily results email, and Excel reports generated cell-for-cell to match the office's original templates. Deployed with **Docker**.
 
 ### 🚗 [Vision-Based CNN Self-Driving Car Prototype](https://github.com/ziqkyy/Vision-Based-CNN-Self-Driving-Car-Prototype)
 > Trained a **9-class Convolutional Neural Network (CNN)** for **real-time obstacle classification** from an **ESP32-CAM** stream, combined with **IR lane keeping** and **ultrasonic braking** on an **Arduino-controlled** prototype, monitored through a **Flask** dashboard.
