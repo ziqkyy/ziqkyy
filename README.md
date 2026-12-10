@@ -98,7 +98,7 @@
 > Designed, built and deployed **7 web systems** across **two palm-oil refinery factories** with **Django (Python) + PostgreSQL**, replacing **35 manual paper forms** and **40 manual Excel reports**:
 > - **Factory 1:** Filling Reports · Daily Jerrycan Reports · Warehouse
 > - **Factory 2:** Production Reports · Utilities & Consumption Reports · Warehouse
-> - **Both factories:** QA Certificates
+> - **Both factories:** Certificates & Email Automation
 >
 > Features **role-based approval workflows** (key in → submit → confirm & lock), **automated variance and loss alerts**, a **tamper-evident audit trail**, **phone-first** forms for factory workers and supervisors, scheduled emails, and Excel / PDF reports generated cell-for-cell to match the office's original templates. Deployed with **Docker** and on an on-site Windows server.
 
