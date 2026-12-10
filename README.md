@@ -95,7 +95,12 @@
 ## 🚀 Featured Projects
 
 ### 🏭 Daily Reports Digitalization (Enterprise System)
-> Built and deployed a **Django (Python) + PostgreSQL** production system for **two palm-oil refinery factories**, replacing **35 manual paper forms** and **40 manual Excel reports**. It covers tank-farm stock, plant production, utilities and gas consumption, warehouse inventory and QA certificates, with **role-based approval workflows** (key in → submit → confirm & lock), **automated variance and loss alerts**, a **tamper-evident audit trail**, **phone-friendly** pages for shift supervisors, a daily results email, and Excel reports generated cell-for-cell to match the office's original templates. Deployed with **Docker**.
+> Designed, built and deployed **7 web systems** across **two palm-oil refinery factories** with **Django (Python) + PostgreSQL**, replacing **35 manual paper forms** and **40 manual Excel reports**:
+> - **Factory 1:** Filling Reports · Daily Jerrycan Reports (blow-moulding machines M1–M10) · Warehouse
+> - **Factory 2:** Production Reports (tank farm, feed tank, plant quality) · Utilities & Consumption Reports · Warehouse
+> - **Both factories:** QA Certificates (licence and permit tracking with expiry reminder emails)
+>
+> Features **role-based approval workflows** (key in → submit → confirm & lock), **automated variance and loss alerts**, a **tamper-evident audit trail**, **phone-first** forms for factory workers and supervisors, scheduled emails, and Excel / PDF reports generated cell-for-cell to match the office's original templates. Deployed with **Docker** and on an on-site Windows server.
 
 ### 🚗 [Vision-Based CNN Self-Driving Car Prototype](https://github.com/ziqkyy/Vision-Based-CNN-Self-Driving-Car-Prototype)
 > Trained a **9-class Convolutional Neural Network (CNN)** for **real-time obstacle classification** from an **ESP32-CAM** stream, combined with **IR lane keeping** and **ultrasonic braking** on an **Arduino-controlled** prototype, monitored through a **Flask** dashboard.
