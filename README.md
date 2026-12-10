@@ -94,7 +94,7 @@
 
 ## 🚀 Featured Projects
 
-### 🏭 Daily Reports Digitalization (Enterprise System)
+### 🏭 Production Forms Digitalization (Enterprise System)
 > Designed, built and deployed **7 web systems** across **two palm-oil refinery factories** with **Django (Python) + PostgreSQL**, replacing **35 manual paper forms** and **40 manual Excel reports**:
 > - **Factory 1:** Filling Reports · Daily Jerrycan Reports · Warehouse
 > - **Factory 2:** Production Reports · Utilities & Consumption Reports · Warehouse
